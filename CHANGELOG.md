@@ -8,6 +8,13 @@
 * metrics for the table in the service's metrics view: consumed read and write capacity units, read and write throttle events
 * the requirements module grants the agent role `cloudwatch:GetMetricStatistics` so metrics show
 
+## [0.7.1](https://github.com/nullplatform/services-dynamo-db/compare/v0.7.0...v0.7.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update dependency opentofu/opentofu to v1.13.11 ([#44](https://github.com/nullplatform/services-dynamo-db/issues/44)) ([45045e9](https://github.com/nullplatform/services-dynamo-db/commit/45045e95f47aaffe780a9a1fd745b0c0893d8df2))
+
 ## [0.7.0](https://github.com/nullplatform/services-dynamo-db/compare/v0.6.3...v0.7.0) (2026-11-19)
 
 
