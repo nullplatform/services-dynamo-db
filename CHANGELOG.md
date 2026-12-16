@@ -8,6 +8,13 @@
 * metrics for the table in the service's metrics view: consumed read and write capacity units, read and write throttle events
 * the requirements module grants the agent role `cloudwatch:GetMetricStatistics` so metrics show
 
+## [0.7.2](https://github.com/nullplatform/services-dynamo-db/compare/v0.7.1...v0.7.2) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** bump nullplatform/scopes/worker-bridge from 2.0.7 to 2.0.9 ([#45](https://github.com/nullplatform/services-dynamo-db/issues/45)) ([e22e3b4](https://github.com/nullplatform/services-dynamo-db/commit/e22e3b4ae64fae90a32e4ac7f7be3fa0203a5cea))
+
 ## [0.7.1](https://github.com/nullplatform/services-dynamo-db/compare/v0.7.0...v0.7.1) (2026-12-09)
 
 
